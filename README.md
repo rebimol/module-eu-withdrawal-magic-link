@@ -9,7 +9,7 @@
 
 Pro-tier UX add-on for [`mageme/module-eu-withdrawal`](https://github.com/mageme/module-eu-withdrawal). Upgrades the withdrawal call-to-action in order and shipment confirmation emails from the lookup form to a tokenised one-click link.
 
-**[Documentation](https://docs.mageme.com)** · **[Get EU Withdrawal Pro](https://mageme.com/magento-2-withdrawal-button-extension.html)**
+**[Documentation](https://eu-withdrawal.docs.mageme.com/pro/magic-link)** · **[Get EU Withdrawal Pro](https://mageme.com/magento-2-withdrawal-button-extension.html)**
 
 ---
 
@@ -56,11 +56,11 @@ Need a feature an extension doesn't cover, or a bespoke Magento build? MageMe ta
 
 ## Support
 
-- Documentation: [docs.mageme.com](https://docs.mageme.com)
+- Documentation: [eu-withdrawal.docs.mageme.com](https://eu-withdrawal.docs.mageme.com/pro/magic-link)
 
 ## Legal disclaimer
 
-Provided **AS-IS, without warranty**, and **not legal advice**. The token lifetime is a security trade-off — set a shorter lifetime if your threat model requires. Whether the CTA suits your transactional-email rules is the merchant's responsibility. See the base module's [full disclaimer](https://docs.mageme.com).
+Provided **AS-IS, without warranty**, and **not legal advice**. The token lifetime is a security trade-off — set a shorter lifetime if your threat model requires. Whether the CTA suits your transactional-email rules is the merchant's responsibility. See the base module's [full disclaimer](https://eu-withdrawal.docs.mageme.com/pro/magic-link).
 
 ## License
 
